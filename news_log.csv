@@ -675,3 +675,7 @@ logged_utc,player_id,web_name,team,status,chance_next_round,news,news_added
 2026-12-16T02:03:19+00:00,547,Mundle,SUN,i,0,Knee injury - Expected back 2 Jan,2026-09-09T14:00:08.462705Z
 2026-12-16T02:03:19+00:00,673,Browne,SUN,i,0,Ankle injury - Unknown return date,2026-12-15T19:00:06.448648Z
 2026-12-16T23:51:45+00:00,207,Mingueza,CRY,a,100,,2026-12-13T21:00:06.471328Z
+2026-12-17T12:39:28+00:00,262,Smith Rowe,FUL,i,0,Hip injury - Expected back 26 Dec,2026-11-20T11:30:05.541395Z
+2026-12-17T12:39:28+00:00,548,Rigg,SUN,d,75,Unspecified injury - 75% chance of playing,2026-12-17T06:00:06.941588Z
+2026-12-17T12:39:28+00:00,549,Talbi,SUN,i,0,Hamstring injury - Expected back 16 Jan,2026-12-13T15:00:06.260755Z
+2026-12-17T12:39:28+00:00,553,Isidor,SUN,d,50,Hamstring injury - 50% chance of playing,2026-12-13T16:30:05.980255Z
